@@ -1,4 +1,3 @@
-```markdown
 <!-- Animated Header -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:312E81,100:7C3AED&text=Prachi%20Chauhan&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Python%20%7C%20AI%20%7C%20Backend%20Engineering&descAlignY=58&animation=fadeIn" width="100%" />
@@ -123,4 +122,3 @@ A full-stack GitHub analytics dashboard that turns repository activity into mean
 </p>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
-```
