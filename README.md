@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Prachi Chauhan 👋</h1>
 
-<h3 align="center">Python & AI Developer | Backend Development | Building Intelligent Systems</h3>
+<h3 align="center">Python & AI Developer | Backend Engineering | AI Systems</h3>
 
 <p align="center">
   Final-Year Computer Science Student at AKTU (2027)
@@ -25,38 +25,42 @@
 
 ## 👩‍💻 About Me
 
-I'm a final-year Computer Science student passionate about **Python, Backend Engineering, and Artificial Intelligence**.
+I'm a final-year Computer Science student passionate about **Python, Backend Development, and Artificial Intelligence**.
 
-I enjoy turning ideas into practical applications, exploring how AI systems work, and solving problems through code.
+I enjoy building practical applications, exploring AI technologies, and solving problems through code.
 
-- 🔭 Currently building AI-powered applications and backend systems.
+- 🔭 Building AI-powered applications and backend systems.
 - 🧠 Solved **250+ problems on LeetCode**.
-- ⚙️ Interested in APIs, system design, AI agents, and RAG architectures.
-- 🌱 Continuously learning and improving through hands-on projects.
-- 🎯 Looking for opportunities in **Software Engineering and AI Engineering**.
+- ⚙️ Interested in APIs, vector databases, AI agents, and RAG architectures.
+- 🌱 Learning by building real-world projects.
+- 🎯 Exploring opportunities in Software Engineering and AI Engineering.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Languages**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
-### Backend & Frontend
+**Backend & Frontend**
+
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,flask,react,html,css" />
 </p>
 
-### AI & Data
+**AI & Data**
+
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
 </p>
@@ -65,67 +69,51 @@ I enjoy turning ideas into practical applications, exploring how AI systems work
 
 ## 🚀 Featured Projects
 
-### 1. 🧠 VectorDB — Build a Vector Database from Scratch
+### 🧠 1. VectorDB — Build a Vector Database from Scratch
 
-A Python-based vector database implementing multiple similarity search algorithms and a local RAG pipeline.
+A Python-based vector database implementing multiple similarity search algorithms, document retrieval, and a local RAG pipeline.
 
 **Key Features**
-- HNSW, KD-Tree, and Brute Force search.
+- HNSW, KD-Tree, and Brute Force search algorithms.
 - Cosine, Euclidean, and Manhattan distance metrics.
 - Document ingestion, chunking, and vector embeddings.
 - RAG-based question answering using Ollama.
 - FastAPI backend with an interactive web interface.
-- Search benchmarking and vector visualization.
+- Search benchmarking and 2D vector visualization.
 
-**Tech:** `Python` `FastAPI` `NumPy` `HNSW` `KD-Tree` `Ollama` `LangChain`
+**Tech Stack:** `Python` `FastAPI` `NumPy` `HNSW` `KD-Tree` `Ollama` `LangChain`
 
-🔗 [View Repository](https://github.com/prachichauhan006/vectordb-python)
-
----
-
-### 2. 🤖 AI Debugging Agent
-
-An AI-powered debugging agent that analyzes Python errors, understands tracebacks, suggests fixes, and validates solutions.
-
-**Key Features**
-- Traceback analysis.
-- Multi-step AI reasoning workflow.
-- Automated debugging assistance.
-- Pytest-based validation.
-
-**Tech:** `Python` `FastAPI` `LangChain` `Groq API` `Llama 3.3 70B`
+<p>
+  <a href="https://github.com/prachichauhan006/vectordb-python">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-### 3. 📊 DevPulse — GitHub Analytics Dashboard
+### 📊 2. DevPulse — Developer Productivity & Code Health Analyzer
 
-A full-stack dashboard that transforms GitHub activity into meaningful insights about developer productivity and repository health.
-
-**Key Features**
-- Secure OAuth2 authentication.
-- Live GitHub data integration.
-- Asynchronous API fetching.
-- Visual developer analytics.
-
-**Tech:** `React` `FastAPI` `Python` `GitHub REST API`
-
-🔗 [View Repository](https://github.com/prachichauhan006/devpulse-analyzer)
-
----
-
-### 4. 🔐 AirPay — Offline UPI Simulation
-
-An offline payment simulation system that explores peer-to-peer transaction communication over WiFi relay nodes.
+A full-stack GitHub analytics dashboard that transforms repository activity into meaningful insights about developer productivity and code health.
 
 **Key Features**
-- Offline transaction simulation.
-- WiFi-based communication.
-- RSA-2048 encryption.
-- TCP socket communication.
+- GitHub OAuth authentication.
+- Repository selection and analysis.
+- Interactive commit activity charts for the last 14 days.
+- Code Health Score based on commit frequency, team size, and PR merge rate.
+- Pull Request analytics: open, closed, and merged PRs.
+- Smart Insights with automated repository suggestions.
 
-**Tech:** `Python` `RSA-2048` `TCP Sockets` `Tkinter`
+**Tech Stack:** `React` `Vite` `Python` `FastAPI` `GitHub OAuth` `PyGithub` `Recharts`
 
-🔗 [View Repository](https://github.com/prachichauhan006/AirPay)
+<p>
+  <a href="https://github.com/prachichauhan006/devpulse-analyzer">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p>
+  <i>Currently under active development, with ongoing improvements to analytics, security, and user experience.</i>
+</p>
 
 ---
 
@@ -145,12 +133,12 @@ An offline payment simulation system that explores peer-to-peer transaction comm
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
 
-<h3 align="center">💡 Build. Break. Learn. Improve. Repeat.</h3>
+<h3 align="center">Build. Learn. Experiment. Improve.</h3>
 
 <p align="center">
   <i>Turning curiosity into code and ideas into real-world solutions.</i>
